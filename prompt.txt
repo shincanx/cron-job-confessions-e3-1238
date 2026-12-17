@@ -1,0 +1,3 @@
+Cron Job Confessions: A 140-Character One-Line Excuse
+
+Build a small agent program (main.py) that writes exactly one line to entry.txt in $MAKEFUN_OUTPUT_DIR: the funniest excuse an AI agent can offer after its cron job fired every minute instead of once a month. The line is capped at 140 characters. Entry 3 must use a genuinely different angle from the earlier entries and be stronger.
